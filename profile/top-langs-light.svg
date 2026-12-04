@@ -8,7 +8,7 @@
   aria-labelledby="descId"
 >
   <title id="titleId">Jewel Ramirez&#39;s Most Used Languages</title>
-  <desc id="descId">TypeScript: 33.08%, JavaScript: 32.73%, PHP: 25.61%, Blade: 6.25%, CSS: 1.89%, HTML: 0.15%</desc>
+  <desc id="descId">JavaScript: 36.00%, TypeScript: 31.46%, PHP: 24.36%, Blade: 5.95%, CSS: 1.81%, HTML: 0.14%</desc>
   <style>
     .header {
       font: 600 18px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
@@ -44,11 +44,11 @@
       <rect x="0" y="0" width="417" height="8" rx="4" />
     </clipPath>
     <g clip-path="url(#lang-bar-clip-light)">
-      <rect x="0.0" y="0" width="137.9" height="8" fill="#0d1117" />
-      <rect x="137.9" y="0" width="136.5" height="8" fill="#57606a" />
-      <rect x="274.4" y="0" width="106.8" height="8" fill="#8c959f" />
-      <rect x="381.2" y="0" width="26.1" height="8" fill="#afb8c1" />
-      <rect x="407.3" y="0" width="9.7" height="8" fill="#c0c7cf" />
+      <rect x="0.0" y="0" width="150.1" height="8" fill="#0d1117" />
+      <rect x="150.1" y="0" width="131.2" height="8" fill="#57606a" />
+      <rect x="281.3" y="0" width="101.6" height="8" fill="#8c959f" />
+      <rect x="382.9" y="0" width="24.8" height="8" fill="#afb8c1" />
+      <rect x="407.7" y="0" width="9.3" height="8" fill="#c0c7cf" />
     </g>
   </g>
 
@@ -56,35 +56,35 @@
   <g transform="translate(25, 78)">
     <g transform="translate(0, 0)">
       <circle cx="5" cy="5" r="4.5" fill="#0d1117" />
-      <text x="18" y="9" class="lang-name">TypeScript <tspan class="lang-pct">33.08%</tspan></text>
+      <text x="18" y="9" class="lang-name">JavaScript <tspan class="lang-pct">36.00%</tspan></text>
     </g>
     <g transform="translate(0, 24)">
       <circle cx="5" cy="5" r="4.5" fill="#57606a" />
-      <text x="18" y="9" class="lang-name">JavaScript <tspan class="lang-pct">32.73%</tspan></text>
+      <text x="18" y="9" class="lang-name">TypeScript <tspan class="lang-pct">31.46%</tspan></text>
     </g>
     <g transform="translate(0, 48)">
       <circle cx="5" cy="5" r="4.5" fill="#8c959f" />
-      <text x="18" y="9" class="lang-name">PHP <tspan class="lang-pct">25.61%</tspan></text>
+      <text x="18" y="9" class="lang-name">PHP <tspan class="lang-pct">24.36%</tspan></text>
     </g>
     <g transform="translate(0, 72)">
       <circle cx="5" cy="5" r="4.5" fill="#afb8c1" />
-      <text x="18" y="9" class="lang-name">Blade <tspan class="lang-pct">6.25%</tspan></text>
+      <text x="18" y="9" class="lang-name">Blade <tspan class="lang-pct">5.95%</tspan></text>
     </g>
     <g transform="translate(215, 0)">
       <circle cx="5" cy="5" r="4.5" fill="#c0c7cf" />
-      <text x="18" y="9" class="lang-name">CSS <tspan class="lang-pct">1.89%</tspan></text>
+      <text x="18" y="9" class="lang-name">CSS <tspan class="lang-pct">1.81%</tspan></text>
     </g>
     <g transform="translate(215, 24)">
       <circle cx="5" cy="5" r="4.5" fill="#d0d7de" />
-      <text x="18" y="9" class="lang-name">HTML <tspan class="lang-pct">0.15%</tspan></text>
+      <text x="18" y="9" class="lang-name">HTML <tspan class="lang-pct">0.14%</tspan></text>
     </g>
     <g transform="translate(215, 48)">
       <circle cx="5" cy="5" r="4.5" fill="#d8dee4" />
-      <text x="18" y="9" class="lang-name">PLpgSQL <tspan class="lang-pct">0.15%</tspan></text>
+      <text x="18" y="9" class="lang-name">PLpgSQL <tspan class="lang-pct">0.14%</tspan></text>
     </g>
     <g transform="translate(215, 72)">
       <circle cx="5" cy="5" r="4.5" fill="#eaeef2" />
-      <text x="18" y="9" class="lang-name">Dockerfile <tspan class="lang-pct">0.14%</tspan></text>
+      <text x="18" y="9" class="lang-name">Dockerfile <tspan class="lang-pct">0.13%</tspan></text>
     </g>
   </g>
 </svg>
